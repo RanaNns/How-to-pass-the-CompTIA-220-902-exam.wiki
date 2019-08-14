@@ -16,7 +16,7 @@ It is safe to say that you are vigilant for continuous exams questions and respo
 
 # WHY YOU SHOULD CHOOSE OUR 220-902 DUMPS FOR CERTIFICATION EXAM PREPARATION
 
-![CompTIA dumps](https://www.certification-questions.com/static/assets/images/CompTIA-dumps/220-902-dumps.png)
+![CompTIA dumps](https://www.certification-questions.com/static/assets/images/comptia-dumps/220-902-dumps.png)
 
 1. The Certification-questions.com 220-902 exam questions are finished, exhaustive and assurances to set you up for уоur CompTIA exam. 
 
